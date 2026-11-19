@@ -1,144 +1,671 @@
-# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
-# This file is distributed under the same license as the PACKAGE package.
-#
-# Rihards Prieditis <rprieditis@gmail.com>, 2009.
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the xfce-apps.xfce4-notifyd package.
+# 
+# Translators:
+# Rihards Priedītis <rprieditis@gmail.com>, 2009
+# Rihards Priedītis <rprieditis@gmail.com>, 2009,2026
 msgid ""
 msgstr ""
-"Project-Id-Version: \n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-11-07 18:14+0100\n"
-"PO-Revision-Date: 2009-10-16 18:02+0100\n"
-"Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
-"Language-Team: Latvian <translation-team-lv@lists.sourceforge.net>\n"
-"Language: lv\n"
+"Project-Id-Version: Xfce Apps\n"
+"Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
+"POT-Creation-Date: 2026-04-03 12:57+0200\n"
+"PO-Revision-Date: 2013-07-03 18:39+0000\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>, 2009,2026\n"
+"Language-Team: Latvian (http://app.transifex.com/xfce/xfce-apps/language/lv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 1.0\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
-"2);\n"
+"Language: lv\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : 2);\n"
 
-#: ../xfce4-notifyd/main.c:50 ../xfce4-notifyd/main.c:60
-#: ../xfce4-notifyd-config/main.c:229
-msgid "Xfce Notify Daemon"
-msgstr "Xfce paziņojumu dēmons"
+#: common/xfce-notify-log-util.c:379
+msgid "Do you really want to clear the notification log?"
+msgstr "Vai tiešām vēlaties notīrīt paziņojumu žurnālu?"
 
-#: ../xfce4-notifyd/main.c:53
-#, c-format
-msgid "Unknown option \"%s\"\n"
-msgstr "Nezināma opcija \"%s\"\n"
+#: common/xfce-notify-log-util.c:384
+msgid "Clear notification log"
+msgstr "Notīrīt paziņojumu žurnālu"
 
-#: ../xfce4-notifyd/main.c:62
-msgid "Unable to start notification daemon"
-msgstr "Neizdevās sākt paziņojuma dēmonu"
+#: common/xfce-notify-log-util.c:387
+#: xfce4-notifyd-config/xfce-notify-log-viewer.c:928
+msgid "Cancel"
+msgstr "Atcelt"
 
-#: ../xfce4-notifyd/xfce-notify-daemon.c:1073
-#, c-format
-msgid "Unable to connect to D-Bus session bus"
-msgstr "Neizdevās savienoties ar D-Buss sesijas kopni"
+#: common/xfce-notify-log-util.c:389
+#: xfce4-notifyd-config/xfce-notify-log-viewer.c:204
+msgid "Clear"
+msgstr "Notīrīt"
 
-#: ../xfce4-notifyd/xfce-notify-daemon.c:1090
-#, fuzzy, c-format
-msgid "Another notification xndaemon is already running"
-msgstr "Cits paziņojumu dēmons jau skrien"
+#: common/xfce-notify-log-util.c:406 common/xfce-notify-log-util.c:414
+msgid "include icon cache"
+msgstr "ieskaitot ikonu kešatmiņu"
 
-#: ../xfce4-notifyd/xfce-notify-window.c:756
-#, c-format
-msgid "%s could not be launched"
-msgstr ""
+#: common/xfce-notify-log-util.c:451
+msgid "Now"
+msgstr "Tagad"
 
-#: ../xfce4-notifyd/xfce-notify-window.c:857
-msgid "image: "
-msgstr "attēls: "
-
-#: ../xfce4-notifyd-config/main.c:196
-msgid "Theme"
-msgstr "Tēma"
-
-#: ../xfce4-notifyd-config/main.c:231
-msgid "Settings daemon is unavailable"
-msgstr "Uzstādījumu dēmons nav pieejams"
-
-#: ../xfce4-notifyd-config/main.c:286
-msgid "Display version information"
-msgstr "Attēlot versijas informāciju"
-
-#: ../xfce4-notifyd-config/main.c:287
-msgid "Settings manager socket"
-msgstr "Uzstādījumu pārvaldnieka sokets"
-
-#: ../xfce4-notifyd-config/main.c:287
-msgid "SOCKET_ID"
-msgstr "SOCKET_ID"
-
-#: ../xfce4-notifyd-config/main.c:297
-#, c-format
-msgid "Type '%s --help' for usage."
-msgstr "Ievadiet \"%s --help\", lai iegūtu lietošanas informāciju."
-
-#: ../xfce4-notifyd-config/main.c:309
-#, c-format
-msgid "Released under the terms of the GNU General Public License, version 2\n"
-msgstr "Izlaists zem GNU General Public License, versija 2\n"
-
-#: ../xfce4-notifyd-config/main.c:310
-#, c-format
-msgid "Please report bugs to %s.\n"
-msgstr "Lūdzu ziņojiet par kļūdā, uz %s.\n"
-
-#: ../xfce4-notifyd-config/xfce4-notifyd-config.glade.h:1
-msgid "Bottom left"
-msgstr ""
-
-#: ../xfce4-notifyd-config/xfce4-notifyd-config.glade.h:2
-msgid "Bottom right"
-msgstr ""
-
-#: ../xfce4-notifyd-config/xfce4-notifyd-config.glade.h:3
-#: ../xfce4-notifyd-config/xfce4-notifyd-config.desktop.in.h:1
-msgid "Customize how notifications appear on your screen"
-msgstr "Pielāgojiet, kā paziņojumu parādās uz jūsu ekrāna"
-
-#: ../xfce4-notifyd-config/xfce4-notifyd-config.glade.h:4
-msgid "Default _position:"
-msgstr "Noklusētā _pozīcija:"
-
-#: ../xfce4-notifyd-config/xfce4-notifyd-config.glade.h:5
-#: ../xfce4-notifyd-config/xfce4-notifyd-config.desktop.in.h:2
+#: panel-plugin/notification-plugin.c:340
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:46
+#: xfce4-notifyd-config/xfce4-notifyd-config.desktop.in:4
 msgid "Notifications"
 msgstr "Paziņojumi"
 
-#: ../xfce4-notifyd-config/xfce4-notifyd-config.glade.h:6
-msgid "Top left"
-msgstr ""
+#: panel-plugin/notification-plugin-dialogs.c:49
+#, c-format
+msgid "Unable to open the following url: %s"
+msgstr "Neizdevās atvērt šo URL: %s"
 
-#: ../xfce4-notifyd-config/xfce4-notifyd-config.glade.h:7
-msgid "Top right"
-msgstr ""
+#: panel-plugin/notification-plugin-dialogs.c:133
+msgid "This is the notification plugin"
+msgstr "Šis ir paziņojumu spraudnis"
 
-#: ../xfce4-notifyd-config/xfce4-notifyd-config.glade.h:8
-msgid "_Disappear after:"
-msgstr "_Pazust pēc:"
+#: panel-plugin/notification-plugin-dialogs.c:135
+msgid "Copyright © 2017 Simon Steinbeiß\n"
+msgstr "Autortiesības © 2017 Simon Steinbeiß\n"
 
-#: ../xfce4-notifyd-config/xfce4-notifyd-config.glade.h:9
-msgid "_Fade to transparent"
-msgstr "_Izzust caurspīdīgi"
+#: panel-plugin/notification-plugin-log.c:151
+msgid "<b>_Do not disturb</b>"
+msgstr "<b>_Netraucēt</b>"
 
-#: ../xfce4-notifyd-config/xfce4-notifyd-config.glade.h:10
-msgid "_Opacity:"
-msgstr "_Necaurspīdība"
+#: panel-plugin/notification-plugin-log.c:355
+#: xfce4-notifyd-config/xfce-notify-log-viewer.c:174
+msgid "Unable to open notification log"
+msgstr "Neizdevās atvērt paziņojumu žurnālu"
 
-#: ../xfce4-notifyd-config/xfce4-notifyd-config.glade.h:11
+#: panel-plugin/notification-plugin-log.c:357
+msgid "No unread notifications"
+msgstr "Nav nelasītu paziņojumu"
+
+#: panel-plugin/notification-plugin-log.c:359
+msgid "No notifications"
+msgstr "Nav paziņojumu"
+
+#: panel-plugin/notification-plugin-log.c:381
+msgid "_Clear log"
+msgstr "_Notīrīt žurnālu"
+
+#: panel-plugin/notification-plugin-log.c:392
+msgid "_Mark all read"
+msgstr "_Atzīmēt visus kā lasītus"
+
+#: panel-plugin/notification-plugin-log.c:401
+msgid "_Notification settings…"
+msgstr "_Paziņojumu iestatījumi…"
+
+#: panel-plugin/notification-plugin-settings.glade:30
+msgid "Notification Plugin Settings"
+msgstr "Paziņojumu spraudņa iestatījumi"
+
+#: panel-plugin/notification-plugin-settings.glade:46
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:66
+msgid "_Help"
+msgstr "_Palīdzība"
+
+#: panel-plugin/notification-plugin-settings.glade:61
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:82
+msgid "_Close"
+msgstr "_Aizvērt"
+
+#: panel-plugin/notification-plugin-settings.glade:98
+msgid "Size of icons in menu"
+msgstr "Ikonu izmērs izvēlnē"
+
+#: panel-plugin/notification-plugin-settings.glade:99
+msgid "Size of the icon shown next to each notification listed in the menu"
+msgstr "Izvēlnē katram paziņojumam blakus rādītās ikonas izmērs"
+
+#: panel-plugin/notification-plugin-settings.glade:126
+msgid "Number of notifications to show"
+msgstr "Rādāmo paziņojumu skaits"
+
+#: panel-plugin/notification-plugin-settings.glade:154
+msgid "Only show notifications from today"
+msgstr "Rādīt tikai šodienas paziņojumus"
+
+#: panel-plugin/notification-plugin-settings.glade:178
+msgid "Hide 'Clear log' confirmation dialog"
+msgstr "Nerādīt žurnāla notīrīšanas apstiprinājuma dialoglodziņu"
+
+#: panel-plugin/notification-plugin-settings.glade:202
+msgid "Hide panel button when no unread notifications"
+msgstr "Paslēpt paneļa pogu, ja nav nelasītu paziņojumu"
+
+#: panel-plugin/notification-plugin-settings.glade:225
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:891
+msgid "Appearance"
+msgstr "Izskats"
+
+#: panel-plugin/notification-plugin-settings.glade:242
+msgid "Show in menu"
+msgstr "Rādīt izvēlnē"
+
+#: panel-plugin/notification-plugin-settings.glade:256
+msgid "All notifications"
+msgstr "Visus paziņojumus"
+
+#: panel-plugin/notification-plugin-settings.glade:257
+msgid "Unread notifications"
+msgstr "Nelasītos paziņojumus"
+
+#: panel-plugin/notification-plugin-settings.glade:269
+msgid "Behavior"
+msgstr "Uzvedība"
+
+#: panel-plugin/notification-plugin-settings.glade:286
+msgid "After showing the menu"
+msgstr "Pēc izvēlnes parādīšanas"
+
+#: panel-plugin/notification-plugin-settings.glade:300
+msgid "Mark all log entries read"
+msgstr "Atzīmēt visus žurnāla ierakstus kā lasītus"
+
+#: panel-plugin/notification-plugin-settings.glade:301
+msgid "Mark shown log entries read"
+msgstr "Atzīmēt parādītos žurnāla ierakstus kā lasītus"
+
+#: panel-plugin/notification-plugin-settings.glade:302
+msgid "Do nothing"
+msgstr "Neko nedarīt"
+
+#: panel-plugin/notification-plugin.desktop.in:5
+msgid "Notification Plugin"
+msgstr "Paziņojumu spraudnis"
+
+#: panel-plugin/notification-plugin.desktop.in:6
+msgid "Notification plugin for the Xfce panel"
+msgstr "Paziņojumu spraudnis Xfce panelim"
+
+#: xfce4-notifyd/main.c:62
+msgid ""
+"Your Wayland compositor does not support required protocol wlr-layer-shell."
+msgstr "Jūsu Wayland kompozitors neatbalsta vajadzīgo protokolu wlr-layer-shell."
+
+#: xfce4-notifyd/main.c:69
+msgid "xfce4-notifyd was built without support for your windowing system."
+msgstr "xfce4-notifyd būvēts bez jūsu logu sistēmas atbalsta."
+
+#: xfce4-notifyd/main.c:88 xfce4-notifyd/main.c:99 xfce4-notifyd/main.c:111
+#: xfce4-notifyd-config/main.c:1272
+msgid "Xfce Notify Daemon"
+msgstr "Xfce paziņojumu dēmons"
+
+#: xfce4-notifyd/main.c:91
+#, c-format
+msgid "Unknown option \"%s\"\n"
+msgstr "Nezināma opcija „%s”\n"
+
+#: xfce4-notifyd/main.c:101 xfce4-notifyd/main.c:113
+msgid "Unable to start notification daemon"
+msgstr "Neizdevās startēt paziņojumu dēmonu"
+
+#: xfce4-notifyd/xfce-notify-daemon.c:590
+msgid "Another notification daemon is running, exiting\n"
+msgstr "Darbojas cits paziņojumu dēmons, iziet\n"
+
+#: xfce4-notifyd/xfce-notify-daemon-log.c:175
+#: xfce4-notifyd/xfce-notify-daemon-log.c:206
+#: xfce4-notifyd/xfce-notify-daemon-log.c:240
+#: xfce4-notifyd/xfce-notify-daemon-log.c:253
+#: xfce4-notifyd/xfce-notify-daemon-log.c:287
+#: xfce4-notifyd/xfce-notify-daemon-log.c:301
+#: xfce4-notifyd/xfce-notify-daemon-log.c:313
+#: xfce4-notifyd/xfce-notify-daemon-log.c:327
+#: xfce4-notifyd/xfce-notify-daemon-log.c:339
+msgid "Log is unavailable"
+msgstr "Žurnāls nav pieejams"
+
+#: xfce4-notifyd/xfce-notify-daemon-log.c:180
+msgid "Log entry not found"
+msgstr "Žurnāla ieraksts nav atrasts"
+
+#: xfce4-notifyd/xfce-notify-log.c:235
+#, c-format
+msgid "The notification log directory (%s) is not a directory"
+msgstr "Paziņojumu žurnāla mape (%s) nav mape"
+
+#: xfce4-notifyd/xfce-notify-log.c:247
+#, c-format
+msgid "Failed to open notification log: %s"
+msgstr "Neizdevās atvērt paziņojumu žurnālu: %s"
+
+#: xfce4-notifyd/xfce-notify-log.c:331
+#, c-format
+msgid "Failed to prepare SQL statement: %%s (%s)"
+msgstr "Neizdevās sagatavot SQL priekšrakstu: %%s (%s)"
+
+#: xfce4-notifyd/xfce-notify-log.c:360
+msgid "trailing characters at end of statement"
+msgstr "priekšraksta beigās ir lieki simboli"
+
+#: xfce4-notifyd/xfce-notify-log.c:458
+#, c-format
+msgid "Failed to create 'notifications' table: %s"
+msgstr "Neizdevās izveidot tabulu „notifications”: %s"
+
+#: xfce4-notifyd/xfce-notify-log.c:459
+#, c-format
+msgid "Failed to create DB timestamp index: %s"
+msgstr "Neizdevās izveidot DB laikspiedolu indeksu: %s"
+
+#: xfce4-notifyd/xfce-notify-log.c:460
+#, c-format
+msgid "Failed to create DB is_read index: %s"
+msgstr "Neizdevās izveidot DB indeksu is_read: %s"
+
+#: xfce4-notifyd/xfce-notify-window.c:1453
+msgid "Default Action"
+msgstr "Noklusējuma darbība"
+
+#: xfce4-notifyd/xfce4-notifyd.desktop.in:4
+msgid "Xfce Notification Daemon"
+msgstr "Xfce paziņojumu dēmons"
+
+#: xfce4-notifyd-config/main.c:115
+msgid "Notification Preview"
+msgstr "Paziņojuma priekšskatījums"
+
+#: xfce4-notifyd-config/main.c:116
+msgid "This is what notifications will look like"
+msgstr "Šādi izskatīsies paziņojumi"
+
+#: xfce4-notifyd-config/main.c:121
+msgid "Button"
+msgstr "Poga"
+
+#: xfce4-notifyd-config/main.c:128
+msgid "Notification preview failed"
+msgstr "Paziņojuma priekšskatījums neizdevās"
+
+#: xfce4-notifyd-config/main.c:591
+#, c-format
+msgid ""
+"Are you sure you want to delete notification settings for application "
+"\"%s\"?"
+msgstr "Vai tiešām vēlaties dzēst lietotnes „%s” paziņojumu iestatījumus?"
+
+#: xfce4-notifyd-config/main.c:595
+#: xfce4-notifyd-config/xfce-notify-log-viewer.c:930
+msgid "Delete"
+msgstr "Dzēst"
+
+#: xfce4-notifyd-config/main.c:597
+#: xfce4-notifyd-config/xfce4-notifyd-config-known-app.glade:133
+msgid "Forget Application"
+msgstr "Aizmirst lietotni"
+
+#: xfce4-notifyd-config/main.c:697
+msgid "Unspecified applications"
+msgstr "Nenorādītas lietotnes"
+
+#: xfce4-notifyd-config/main.c:930
+#, c-format
+msgid ""
+"<b>Currently only urgent notifications are shown.</b>\n"
+"Notification logging is %s."
+msgstr "<b>Pašlaik tiek rādīti tikai steidzamie paziņojumi.</b>\nPaziņojumu žurnalēšana ir %s."
+
+#: xfce4-notifyd-config/main.c:937
+msgid "enabled"
+msgstr "iespējots"
+
+#: xfce4-notifyd-config/main.c:937
+msgid "disabled"
+msgstr "atspējots"
+
+#: xfce4-notifyd-config/main.c:1173
+msgid ""
+"<big><b>Currently there are no known applications.</b></big>\n"
+"As soon as an application sends a notification\n"
+"it will appear in this list."
+msgstr "<big><b>Pašlaik nav zināmu lietotņu.</b></big>\nTiklīdz kāda lietotne nosūtīs paziņojumu,\ntā parādīsies šajā sarakstā."
+
+#: xfce4-notifyd-config/main.c:1242
+msgid "Released under the terms of the GNU General Public License, version 2\n"
+msgstr "Izlaists saskaņā ar GNU Vispārējās publiskās licences 2. versijas noteikumiem\n"
+
+#: xfce4-notifyd-config/main.c:1243
+#, c-format
+msgid "Please report bugs to %s.\n"
+msgstr "Lūdzu, ziņojiet par kļūdām %s.\n"
+
+#: xfce4-notifyd-config/main.c:1274
+msgid "Settings daemon is unavailable"
+msgstr "Iestatījumu dēmons nav pieejams"
+
+#: xfce4-notifyd-config/main.c:1376
+msgid "Display version information"
+msgstr "Rādīt versijas informāciju"
+
+#: xfce4-notifyd-config/main.c:1377
+msgid "Settings manager socket"
+msgstr "Iestatījumu pārvaldnieka ligzda"
+
+#: xfce4-notifyd-config/main.c:1377
+msgid "SOCKET_ID"
+msgstr "LIGZDAS_ID"
+
+#: xfce4-notifyd-config/xfce-notify-log-viewer.c:176
+msgid ""
+"<big><b>Empty log</b></big>\n"
+"No notifications have been logged yet."
+msgstr "<big><b>Tukšs žurnāls</b></big>\nVēl nav žurnalēts neviens paziņojums."
+
+#: xfce4-notifyd-config/xfce-notify-log-viewer.c:195
+msgid "Refresh"
+msgstr "Atsvaidzināt"
+
+#: xfce4-notifyd-config/xfce-notify-log-viewer.c:196
+msgid "Refresh the notification log"
+msgstr "Atsvaidzināt paziņojumu žurnālu"
+
+#: xfce4-notifyd-config/xfce-notify-log-viewer.c:205
+msgid "Clear the notification log"
+msgstr "Notīrīt paziņojumu žurnālu"
+
+#: xfce4-notifyd-config/xfce-notify-log-viewer.c:213
+msgid "Mark All Read"
+msgstr "Atzīmēt visus kā lasītus"
+
+#: xfce4-notifyd-config/xfce-notify-log-viewer.c:214
+msgid "Mark all unread notifications as read"
+msgstr "Atzīmēt visus nelasītos paziņojumus kā lasītus"
+
+#: xfce4-notifyd-config/xfce-notify-log-viewer.c:222
+msgid "Copy To Clipboard"
+msgstr "Kopēt starpliktuvē"
+
+#: xfce4-notifyd-config/xfce-notify-log-viewer.c:223
+msgid "Copy the selected log entries to the clipboard"
+msgstr "Kopēt atlasītos žurnāla ierakstus starpliktuvē"
+
+#: xfce4-notifyd-config/xfce-notify-log-viewer.c:231
+msgid "Delete Entry"
+msgstr "Dzēst ierakstu"
+
+#: xfce4-notifyd-config/xfce-notify-log-viewer.c:232
+msgid "Deletes the selected log entries"
+msgstr "Dzēš atlasītos žurnāla ierakstus"
+
+#: xfce4-notifyd-config/xfce-notify-log-viewer.c:240
+msgid "Show Log Location"
+msgstr "Rādīt žurnāla atrašanās vietu"
+
+#: xfce4-notifyd-config/xfce-notify-log-viewer.c:241
+msgid "Shows the location of the log file in the file manager"
+msgstr "Rāda žurnāla faila atrašanās vietu failu pārvaldniekā"
+
+#: xfce4-notifyd-config/xfce-notify-log-viewer.c:564
+msgid "Mark log entry _read"
+msgstr "Atzīmēt žurnāla ierakstu kā _lasītu"
+
+#: xfce4-notifyd-config/xfce-notify-log-viewer.c:771
+msgid "Yesterday and before"
+msgstr "Vakar un agrāk"
+
+#: xfce4-notifyd-config/xfce-notify-log-viewer.c:925
+msgid "Delete Selected Log Entries"
+msgstr "Dzēst atlasītos žurnāla ierakstus"
+
+#: xfce4-notifyd-config/xfce-notify-log-viewer.c:1200
+msgid "Loading more log entries..."
+msgstr "Ielādē vairāk žurnāla ierakstu..."
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:144
+msgid ""
+"The notification service is not running. No notifications will be shown."
+msgstr "Paziņojumu pakalpojums nedarbojas. Paziņojumi netiks rādīti."
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:223
+msgid "<b>Currently only urgent notifications are shown.</b>"
+msgstr "<b>Pašlaik tiek rādīti tikai steidzamie paziņojumi.</b>"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:309
+msgid "Fade out"
+msgstr "Izgaist"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:322
+msgid "_Slide out"
+msgstr "_Izslīdēt"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:348
+msgid "Do not disturb"
+msgstr "Netraucēt"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:372
+msgid "<b>Behavior</b>"
+msgstr "<b>Uzvedība</b>"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:386
+msgid "<b>Animations</b>"
+msgstr "<b>Animācijas</b>"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:399
+msgid ""
+"By default the notification bubbles will be shown on the display on which "
+"the mouse pointer is located."
+msgstr "Pēc noklusējuma paziņojumu burbuļi tiek rādīti tajā displejā, kurā atrodas peles rādītājs."
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:401
+msgid "Show notifications on"
+msgstr "Rādīt paziņojumus"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:414
+msgid ""
+"The \"Enable event sounds\" setting in the Appearance Settings dialog must "
+"be checked to hear notification sounds"
+msgstr "Lai dzirdētu paziņojumu skaņas, izskata iestatījumu dialoglodziņā jābūt atzīmētam iestatījumam „Iespējot notikumu skaņas”"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:416
+msgid "_Mute sounds"
+msgstr "_Izslēgt skaņas"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:443
+msgid "Always show percent-value notifications"
+msgstr "Vienmēr rādīt procentu vērtību paziņojumus"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:468
+msgid "When displaying notifications, show"
+msgstr "Rādot paziņojumus, rādīt"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:482
+msgid "icon, summary, and body"
+msgstr "ikonu, kopsavilkumu un pamattekstu"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:483
+msgid "icon and summary"
+msgstr "ikonu un kopsavilkumu"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:484
+msgid "icon and application name"
+msgstr "ikonu un lietotnes nosaukumu"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:498
+msgid "monitor with mouse pointer"
+msgstr "monitorā ar peles rādītāju"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:499
+msgid "primary monitor"
+msgstr "galvenajā monitorā"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:500
+msgid "all monitors"
+msgstr "visos monitoros"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:512
+msgid ""
+"Prevent redundant notifications. If a message with the same summary and body"
+" is already visible on screen, new identical alerts will be suppressed. "
+"Useful for multi-instance applications like chat clients."
+msgstr "Novērst liekus paziņojumus. Ja ekrānā jau redzams ziņojums ar tādu pašu kopsavilkumu un pamattekstu, jauni identiski brīdinājumi tiek apslāpēti. Noder lietotnēm ar vairākām instancēm, piemēram, tērzēšanas klientiem."
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:514
+msgid "_Suppress duplicate notifications"
+msgstr "_Apslāpēt dublētus paziņojumus"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:545
+msgid "General"
+msgstr "Vispārīgi"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:583
 msgid "seconds"
 msgstr "sekundes"
 
-#~ msgid ""
-#~ "Top left\n"
-#~ "Bottom left\n"
-#~ "Top right\n"
-#~ "Bottom right"
-#~ msgstr ""
-#~ "Augšējā kreisajā\n"
-#~ "Apakšējā kreisajā\n"
-#~ "Augšējā labajā\n"
-#~ "Apakšējā labajā"
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:598
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:861
+msgid "10"
+msgstr "10"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:623
+msgid "_Opacity"
+msgstr "_Necaurredzamība"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:637
+msgid "Default _position"
+msgstr "Noklusējuma _novietojums"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:652
+msgid "Top left"
+msgstr "Augšā pa kreisi"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:653
+msgid "Bottom left"
+msgstr "Apakšā pa kreisi"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:654
+msgid "Top right"
+msgstr "Augšā pa labi"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:655
+msgid "Bottom right"
+msgstr "Apakšā pa labi"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:656
+msgid "Top center"
+msgstr "Augšā centrā"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:657
+msgid "Bottom center"
+msgstr "Apakšā centrā"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:687
+msgid "_Theme"
+msgstr "_Motīvs"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:700
+msgid ""
+"Show the notification summary and body when the notification is a percent "
+"value, such as audio volume or screen brightness"
+msgstr "Rādīt paziņojuma kopsavilkumu un pamattekstu, ja paziņojums ir procentu vērtība, piemēram, skaļums vai ekrāna spilgtums"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:702
+msgid "Show text with percent _values"
+msgstr "Rādīt tekstu ar procentu _vērtībām"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:716
+msgid "Date/time _format"
+msgstr "Datuma/laika _formāts"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:737
+msgid "Locale default"
+msgstr "Lokāles noklusējums"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:738
+msgid "Relative times"
+msgstr "Relatīvs laiks"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:739
+msgid "ISO8601"
+msgstr "ISO8601"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:740
+msgid "Custom"
+msgstr "Pielāgots"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:768
+msgid "Show _Preview"
+msgstr "Rādīt _priekšskatījumu"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:794
+msgid "_Disappear after"
+msgstr "_Pazust pēc"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:812
+msgid ""
+"When creating a notification, applications can request how long they'd like "
+"the notification remain on screen. This setting controls whether or not that"
+" request is honored."
+msgstr "Veidojot paziņojumu, lietotnes var pieprasīt, cik ilgi paziņojumam jāpaliek ekrānā. Šis iestatījums nosaka, vai šis pieprasījums tiek ievērots."
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:814
+msgid "Honor app-requested \"Disappear after\" time"
+msgstr "Ievērot lietotnes pieprasīto laiku „Pazust pēc”"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:837
+msgid "_Minimum notification width"
+msgstr "_Minimālais paziņojuma platums"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:909
+msgid "<b>Per-application notification settings</b>"
+msgstr "<b>Paziņojumu iestatījumi katrai lietotnei</b>"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:936
+msgid "Applications"
+msgstr "Lietotnes"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:955
+msgid "Log notifications"
+msgstr "Žurnalēt paziņojumus"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:981
+msgid "only during \"Do not disturb\", or when notification bodies are not shown"
+msgstr "tikai režīmā „Netraucēt” vai kad paziņojumu pamatteksts netiek rādīts"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:982
+msgid "always"
+msgstr "vienmēr"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:994
+msgid "Log applications"
+msgstr "Žurnalēt lietotnes"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:1025
+msgid "all"
+msgstr "visas"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:1026
+msgid "all except blocked"
+msgstr "visas, izņemot bloķētās"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:1027
+msgid "only blocked"
+msgstr "tikai bloķētās"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:1039
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:1055
+msgid "The maximum number of entries to be retained in the log."
+msgstr "Maksimālais žurnālā saglabājamo ierakstu skaits."
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:1051
+msgid "Maximum number of log entries to keep"
+msgstr "Maksimālais saglabājamo žurnāla ierakstu skaits"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.glade:1080
+msgid "Log"
+msgstr "Žurnāls"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config-known-app.glade:27
+msgid "Mute application"
+msgstr "Izslēgt lietotnes skaņu"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config-known-app.glade:62
+msgid "Allow urgent notifications"
+msgstr "Atļaut steidzamus paziņojumus"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config-known-app.glade:98
+msgid "Include in log"
+msgstr "Iekļaut žurnālā"
+
+#: xfce4-notifyd-config/xfce4-notifyd-config.desktop.in:5
+msgid "Customize how notifications appear on your screen"
+msgstr "Pielāgojiet, kā paziņojumi parādās jūsu ekrānā"
