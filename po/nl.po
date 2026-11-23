@@ -129,7 +129,7 @@ msgstr "Verberg de 'Logboek wissen'- bevestigingsdialoog"
 
 #: panel-plugin/notification-plugin-settings.glade:202
 msgid "Hide panel button when no unread notifications"
-msgstr "Werkbalkknop verbergen bij geen ongelezen meldingen"
+msgstr "Verberg werkbalkknop als geen ongelezen meldingen"
 
 #: panel-plugin/notification-plugin-settings.glade:225
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:891
@@ -188,7 +188,7 @@ msgstr "xfce4-notifyd werd gebouwd zonder ondersteuning voor uw venstersysteem."
 #: xfce4-notifyd/main.c:88 xfce4-notifyd/main.c:99 xfce4-notifyd/main.c:111
 #: xfce4-notifyd-config/main.c:1272
 msgid "Xfce Notify Daemon"
-msgstr "Xfce Melding-achtergronddienst"
+msgstr "Xfce Meldingsdienst"
 
 #: xfce4-notifyd/main.c:91
 #, c-format
@@ -201,7 +201,7 @@ msgstr "Kan de meldingsdienst niet starten"
 
 #: xfce4-notifyd/xfce-notify-daemon.c:590
 msgid "Another notification daemon is running, exiting\n"
-msgstr "Bezig met afsluiten, want er draait reeds een andere achtergronddienst voor meldingen\n"
+msgstr "Bezig met afsluiten, want er draait reeds een andere meldingsdienst\n"
 
 #: xfce4-notifyd/xfce-notify-daemon-log.c:175
 #: xfce4-notifyd/xfce-notify-daemon-log.c:206
@@ -275,7 +275,7 @@ msgstr "Knop"
 
 #: xfce4-notifyd-config/main.c:128
 msgid "Notification preview failed"
-msgstr "Meldingvoorbeeld weergeven mislukt"
+msgstr "Meldingvoorbeeld weergeven is mislukt"
 
 #: xfce4-notifyd-config/main.c:591
 #, c-format
@@ -444,7 +444,7 @@ msgstr "<b>Animaties</b>"
 msgid ""
 "By default the notification bubbles will be shown on the display on which "
 "the mouse pointer is located."
-msgstr "Standaard worden de meldingswolkjes getoond op het scherm waarop de muispijl zich bevindt."
+msgstr "Standaard worden de meldingswolkjes getoond op het scherm waarop de muisaanwijzer zich bevindt."
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:401
 msgid "Show notifications on"
@@ -466,7 +466,7 @@ msgstr "Toon altijd percentage-waarde-meldingen"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:468
 msgid "When displaying notifications, show"
-msgstr "Bij het vertonen van meldingen, toon"
+msgstr "Bij het weergeven van meldingen, toon"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:482
 msgid "icon, summary, and body"
@@ -501,7 +501,7 @@ msgstr "Voorkom overtollige meldingen. Indien een boodschap met hetzelfde onderw
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:514
 msgid "_Suppress duplicate notifications"
-msgstr "Dubbele meldingen onderdrukken"
+msgstr "_Dubbele meldingen onderdrukken"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:545
 msgid "General"
@@ -584,11 +584,11 @@ msgstr "Aangepast"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:768
 msgid "Show _Preview"
-msgstr "Toon voorbeeldweergave"
+msgstr "Toon _voorbeeldweergave"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:794
 msgid "_Disappear after"
-msgstr "Verdwijn na"
+msgstr "Verd_wijn na"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:812
 msgid ""
@@ -599,7 +599,7 @@ msgstr "Bij het vervaardigen van een melding, kunnen toepassingen verzoeken hoe 
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:814
 msgid "Honor app-requested \"Disappear after\" time"
-msgstr "Willig de 'Verdwijnen na'-tijd in die een toepassing verzoekt"
+msgstr "Willig de 'Verdwijn na'-tijd in die een toepassing verzoekt"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:837
 msgid "_Minimum notification width"
