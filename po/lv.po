@@ -393,7 +393,7 @@ msgstr "Rādīt žurnāla atrašanās vietu"
 
 #: xfce4-notifyd-config/xfce-notify-log-viewer.c:241
 msgid "Shows the location of the log file in the file manager"
-msgstr "Rāda žurnāla faila atrašanās vietu failu pārvaldniekā"
+msgstr "Rāda žurnāla datnes atrašanās vietu datņu pārvaldniekā"
 
 #: xfce4-notifyd-config/xfce-notify-log-viewer.c:564
 msgid "Mark log entry _read"
