@@ -29,7 +29,7 @@
 #include "notification-plugin-dialogs.h"
 
 /* the website url */
-#define PLUGIN_WEBSITE "https://docs.xfce.org/apps/notifyd/start"
+#define PLUGIN_WEBSITE "https://docs.xfce.org/apps/xfce4-notifyd/start"
 
 
 

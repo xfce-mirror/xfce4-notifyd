@@ -942,7 +942,7 @@ xfce4_notifyd_log_activated (GtkSwitch *log_switch,
 static void xfce4_notifyd_show_help(GtkButton *button,
                                     GtkWidget *dialog)
 {
-    xfce_dialog_show_help_with_version(GTK_WINDOW(dialog), "notifyd", "start", NULL, NULL);
+    xfce_dialog_show_help_with_version(GTK_WINDOW(dialog), "xfce4-notifyd", "start", NULL, NULL);
 }
 
 static void xfce_notify_bus_name_appeared_cb (GDBusConnection *connection,
