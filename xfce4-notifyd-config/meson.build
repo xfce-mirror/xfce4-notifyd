@@ -40,8 +40,6 @@ executable(
   install_dir: get_option('prefix') / get_option('bindir'),
 )
 
-install_man('xfce4-notifyd-config.1')
-
 i18n.merge_file(
   output: 'xfce4-notifyd-config.desktop',
   input: 'xfce4-notifyd-config.desktop.in',
