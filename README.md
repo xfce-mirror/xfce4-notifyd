@@ -35,6 +35,25 @@ details on changes and fixes made in the current release.
     or
 [xfce4-notifyd tags](https://gitlab.xfce.org/apps/xfce4-notifyd/-/tags)
 
+### Required Packages
+
+See [meson.build](meson.build) for the required dependencies and their minimum
+versions.
+
+Some features depend on optional packages and can be turned on or off with
+Meson options:
+
+- X11 support (option `x11`): libX11 and GTK built with the X11 backend. A
+  compositing manager is recommended for transparency and animations.
+- Wayland support (option `wayland`, experimental): gtk-layer-shell and GTK
+  built with the Wayland backend. The compositor must support the layer-shell
+  protocol.
+- Notification sounds (option `sound`): libcanberra.
+- systemd user service (option `systemd`): systemd.
+
+At least one of X11 or Wayland must be enabled, otherwise the notification
+service will not start.
+
 ### Installation
 
 From source code repository:
@@ -52,8 +71,21 @@ From release tarball:
     % meson compile -C build
     % meson install -C build
 
-See the [documentation](https://docs.xfce.org/apps/xfce4-notifyd/start) for the
-list of dependencies and the available build options.
+#### Build Options
+
+Build options are passed to `meson setup`. Run `meson configure build` to list
+all of them with their current values.
+
+The optional features accept `auto` (the default: enabled only if their
+dependencies are found), `enabled` (the configuration fails if the dependencies
+are missing) or `disabled`. For example, to build with Wayland support only:
+
+    % meson setup build -Dx11=disabled -Dwayland=enabled
+
+D-Bus and systemd only look for service files in some directories. When
+installing to a prefix they don't search (for example `/opt/xfce`), set
+`-Ddbus-service-dir=<path>` and `-Dsystemd-user-service-dir=<path>` so that
+xfce4-notifyd can be started automatically.
 
 ### Uninstallation
 
