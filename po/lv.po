@@ -518,7 +518,7 @@ msgstr "10"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:623
 msgid "_Opacity"
-msgstr "_Necaurredzamība"
+msgstr "_Necaurspīdība"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:637
 msgid "Default _position"
