@@ -58,18 +58,18 @@ service will not start.
 
 From source code repository:
 
-    % cd xfce4-notifyd
-    % meson setup build
-    % meson compile -C build
-    % meson install -C build
+    $ cd xfce4-notifyd
+    $ meson setup build
+    $ meson compile -C build
+    $ meson install -C build
 
 From release tarball:
 
-    % tar xf xfce4-notifyd-<version>.tar.bz2
-    % cd xfce4-notifyd-<version>
-    % meson setup build
-    % meson compile -C build
-    % meson install -C build
+    $ tar xf xfce4-notifyd-<version>.tar.bz2
+    $ cd xfce4-notifyd-<version>
+    $ meson setup build
+    $ meson compile -C build
+    $ meson install -C build
 
 #### Build Options
 
@@ -80,7 +80,7 @@ The optional features accept `auto` (the default: enabled only if their
 dependencies are found), `enabled` (the configuration fails if the dependencies
 are missing) or `disabled`. For example, to build with Wayland support only:
 
-    % meson setup build -Dx11=disabled -Dwayland=enabled
+    $ meson setup build -Dx11=disabled -Dwayland=enabled
 
 D-Bus and systemd only look for service files in some directories. When
 installing to a prefix they don't search (for example `/opt/xfce`), set
@@ -91,7 +91,7 @@ xfce4-notifyd can be started automatically.
 
 From source code repository or tarball:
 
-    % ninja uninstall -C build
+    $ ninja uninstall -C build
 
 ### Reporting Bugs
 
