@@ -1,111 +1,100 @@
-# Xfce Notify Daemon
+[![License](https://img.shields.io/badge/License-GPL%20v2-blue.svg)](https://gitlab.xfce.org/apps/xfce4-notifyd/-/blob/master/COPYING)
 
-The Xfce Notify Daemon (or `xfce4-notifyd`) is a small program that implements
-the "server-side" portion of the Freedesktop desktop notifications
-specification. Applications that wish to pop up a notification bubble in a
-standard way can implicitly make use of xfce4-notifyd to do so by sending
-standard messages over D-Bus using the `org.freedesktop.Notifications`
-interface.
+# xfce4-notifyd
 
-Apart from the notification server, a panel plugin is included which shows recent
-notifications in a dropdown menu in the Xfce Panel.
+xfce4-notifyd is a notification service for the [Xfce](https://www.xfce.org/)
+desktop environment.
 
+It implements the "server-side" portion of the Freedesktop [desktop
+notifications
+specification](https://specifications.freedesktop.org/notification-spec/latest/):
+applications can pop up a notification bubble in a standard way by sending
+messages over D-Bus using the `org.freedesktop.Notifications` interface. It
+also includes a settings dialog, and a plugin for the Xfce panel which shows
+recent notifications in a dropdown menu. X11 and Wayland (experimental) are
+supported.
 
-## Dependencies
+----
 
-* gtk+ 3.22
-* glib 2.68
-* libxfce4util 4.12.0
-* libxfce4ui 4.12.0
-* xfconf 4.10
-* libnotify 0.7
-* libxfce4panel 4.12.0 (for the panel plugin)
-* sqlite 3.34
-* libcanberra 0.30 (optional; required for sound support)
+### Homepage
 
-Additionally, on X11, having a compositing manager running is
-recommended. This is necessary for features like transparency and
-animations.
+[xfce4-notifyd documentation](https://docs.xfce.org/apps/xfce4-notifyd/start)
 
-Wayland support seems to work, but should be considered experimental,
-and may not work with all Wayland compositors. Wayland support
-additionally requires:
+### Changelog
 
-* gtk-layer-shell 0.7
+See [NEWS](https://gitlab.xfce.org/apps/xfce4-notifyd/-/blob/master/NEWS) for
+details on changes and fixes made in the current release.
 
-Your Wayland compositor must support the layer-shell protocol.
+### Source Code Repository
 
+[xfce4-notifyd source code](https://gitlab.xfce.org/apps/xfce4-notifyd)
 
-## Installation
+### Download a Release Tarball
 
-The usual:
+[xfce4-notifyd archive](https://archive.xfce.org/src/apps/xfce4-notifyd)
+    or
+[xfce4-notifyd tags](https://gitlab.xfce.org/apps/xfce4-notifyd/-/tags)
 
-```
-meson setup build
-meson compile -C build
-meson install -C build
-```
+### Required Packages
 
-should work just fine.  Pass `--prefix=/path/to/wherever` to install in a
-location other than the default `/usr/local`.
+See [meson.build](meson.build) for the required dependencies and their minimum
+versions.
 
-X11 and Wayland support will be autodetected, but you can pass
-`-Dx11=enabled`, `-Dwayland=enabled`, `-Dx11=disabled`, and/or
-`-Dwayland=disabled` to require and/or explicitly disable support for
-either.
+Some features depend on optional packages and can be turned on or off with
+Meson options:
 
-In order for xfce4-notifyd to be started automatically, you must have a
-`<servicedir>` directive in your D-Bus session configuration file.  If
-you install xfce4-notifyd to a standard prefix (like `/usr`), you
-shouldn't have to worry about this.
+- X11 support (option `x11`): libX11 and GTK built with the X11 backend. A
+  compositing manager is recommended for transparency and animations.
+- Wayland support (option `wayland`, experimental): gtk-layer-shell and GTK
+  built with the Wayland backend. The compositor must support the layer-shell
+  protocol.
+- Notification sounds (option `sound`): libcanberra.
+- systemd user service (option `systemd`): systemd.
 
-If you install xfce4-notifyd to a non-standard prefix, the D-Bus and
-systemd service and unit files will be installed to the non-standard
-prefix as well, in places where the respective daemons may not be able
-to find them.  You can pass `-Ddbus-service-dir=` and
-`-Dsystemd-user-service-dir=` to `meson setup` in order to set the
-appropriate directories.  If you want `meson setup` to automatically
-figure out the correct places to put those files (which may be outside
-your installation prefix), you can leave the value empty for those two
-command-line options.
+At least one of X11 or Wayland must be enabled, otherwise the notification
+service will not start.
+
+### Installation
+
+From source code repository:
+
+    $ cd xfce4-notifyd
+    $ meson setup build
+    $ meson compile -C build
+    $ meson install -C build
+
+From release tarball:
+
+    $ tar xf xfce4-notifyd-<version>.tar.bz2
+    $ cd xfce4-notifyd-<version>
+    $ meson setup build
+    $ meson compile -C build
+    $ meson install -C build
+
+#### Build Options
+
+Build options are passed to `meson setup`. Run `meson configure build` to list
+all of them with their current values.
+
+The optional features accept `auto` (the default: enabled only if their
+dependencies are found), `enabled` (the configuration fails if the dependencies
+are missing) or `disabled`. For example, to build with Wayland support only:
+
+    $ meson setup build -Dx11=disabled -Dwayland=enabled
+
+D-Bus and systemd only look for service files in some directories. When
+installing to a prefix they don't search (for example `/opt/xfce`), set
+`-Ddbus-service-dir=<path>` and `-Dsystemd-user-service-dir=<path>` so that
+xfce4-notifyd can be started automatically.
 
 ### Uninstallation
 
-```
-ninja uninstall -C build
-```
+From source code repository or tarball:
 
-## Configuration
+    $ ninja uninstall -C build
 
-Run `xfce4-notifyd-config` to display the settings dialog.
+### Reporting Bugs
 
-The panel plugin has a separate properties dialog, which shows all configuration
-options for it.
-
-### Hidden Settings
-
-There is currently only one hidden setting (all others are configurable
-via the settings dialog), which can be set using `xfconf-query` (on
-channel `xfce4-notifyd`):
-
-* `/compat/use-override-redirect-windows` (boolean): this defaults to
-  `false`.  If your window manager displays notification windows in a
-  strange way (gives it borders or a titlebar, doesn't allow it above
-  fullscreen windows, etc.), you can try setting this to `true`.  Be
-  aware, though, that notifications may end up being displayed above
-  your screen saver / screen locker, which you might consider an
-  unacceptable security risk.
-
-
-## Theming
-
-Xfce4-notifyd uses Gtk+'s standard theming system.  For examples, check
-out the themes included with xfce4-notifyd.  Custom themes can be placed
-in `$HOME/.themes/$THEME_NAME/xfce4-notify-4.0`, using a file called
-`gtk.css`.  You can also override notification styles directly in a GTK3
-theme using the `#XfceNotifyWindow` widget name.
-
-If you have created a cool theme you can submit it by opening an issue
-on [Xfce GitLab](https://gitlab.xfce.org/apps/xfce4-notifyd/-/issues).
-For themes shipped with xfce4-notifyd, all parts are required to be
-redistributable under the terms of a license compatible with GPLv2.
+Visit the [reporting bugs](https://docs.xfce.org/apps/xfce4-notifyd/bugs) page to
+view currently open bug reports and instructions on reporting new bugs or
+submitting bugfixes.
