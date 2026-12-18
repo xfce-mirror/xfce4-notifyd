@@ -20,11 +20,11 @@ msgstr ""
 
 #: common/xfce-notify-log-util.c:379
 msgid "Do you really want to clear the notification log?"
-msgstr "Хабарламалар журналын тазартуды шынымен қалайсыз ба?"
+msgstr "Хабарландырулар журналын тазарту керек пе?"
 
 #: common/xfce-notify-log-util.c:384
 msgid "Clear notification log"
-msgstr "Хабарламалар журналын тазарту"
+msgstr "Хабарландырулар журналын тазарту"
 
 #: common/xfce-notify-log-util.c:387
 #: xfce4-notifyd-config/xfce-notify-log-viewer.c:928
@@ -48,16 +48,16 @@ msgstr "Қазір"
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:46
 #: xfce4-notifyd-config/xfce4-notifyd-config.desktop.in:4
 msgid "Notifications"
-msgstr "Хабарламалар"
+msgstr "Хабарландырулар"
 
 #: panel-plugin/notification-plugin-dialogs.c:49
 #, c-format
 msgid "Unable to open the following url: %s"
-msgstr "Келесі url адресін ашу мүмкін емес: %s"
+msgstr "Мына URL адресін ашу мүмкін емес: %s"
 
 #: panel-plugin/notification-plugin-dialogs.c:133
 msgid "This is the notification plugin"
-msgstr "Бұл - хабарламалар плагині"
+msgstr "Бұл — хабарландырулар плагині"
 
 #: panel-plugin/notification-plugin-dialogs.c:135
 msgid "Copyright © 2017 Simon Steinbeiß\n"
@@ -65,20 +65,20 @@ msgstr "Copyright © 2017 Simon Steinbeiß\n"
 
 #: panel-plugin/notification-plugin-log.c:151
 msgid "<b>_Do not disturb</b>"
-msgstr "<b>Мазам_ды алмау</b>"
+msgstr "<b>Ма_заламаңыз</b>"
 
 #: panel-plugin/notification-plugin-log.c:355
 #: xfce4-notifyd-config/xfce-notify-log-viewer.c:174
 msgid "Unable to open notification log"
-msgstr "Хабарламалар журналын ашу мүмкін емес"
+msgstr "Хабарландырулар журналын ашу мүмкін емес"
 
 #: panel-plugin/notification-plugin-log.c:357
 msgid "No unread notifications"
-msgstr "Оқылмаған хабарламалар жоқ"
+msgstr "Оқылмаған хабарландырулар жоқ"
 
 #: panel-plugin/notification-plugin-log.c:359
 msgid "No notifications"
-msgstr "Хабарламалар жоқ"
+msgstr "Хабарландырулар жоқ"
 
 #: panel-plugin/notification-plugin-log.c:381
 msgid "_Clear log"
@@ -90,11 +90,11 @@ msgstr "_Барлығын оқылған деп белгілеу"
 
 #: panel-plugin/notification-plugin-log.c:401
 msgid "_Notification settings…"
-msgstr "_Хабарламалар баптаулары…"
+msgstr "_Хабарландырулар баптаулары…"
 
 #: panel-plugin/notification-plugin-settings.glade:30
 msgid "Notification Plugin Settings"
-msgstr "Хабарламалар плагині баптаулары"
+msgstr "Хабарландырулар плагинінің баптаулары"
 
 #: panel-plugin/notification-plugin-settings.glade:46
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:66
@@ -112,28 +112,28 @@ msgstr "Мәзірдегі таңбашалардың өлшемі"
 
 #: panel-plugin/notification-plugin-settings.glade:99
 msgid "Size of the icon shown next to each notification listed in the menu"
-msgstr "Мәзірде көрсетілген әрбір хабарламаның қасындағы таңбашаның өлшемі"
+msgstr "Мәзірдегі әр хабарландырудың жанындағы таңбаша өлшемі"
 
 #: panel-plugin/notification-plugin-settings.glade:126
 msgid "Number of notifications to show"
-msgstr "Көрсетілетін хабарламалар саны"
+msgstr "Көрсетілетін хабарландырулар саны"
 
 #: panel-plugin/notification-plugin-settings.glade:154
 msgid "Only show notifications from today"
-msgstr "Тек бүгінгі хабарламаларды көрсету"
+msgstr "Тек бүгінгі хабарландыруларды көрсету"
 
 #: panel-plugin/notification-plugin-settings.glade:178
 msgid "Hide 'Clear log' confirmation dialog"
-msgstr "\"Журналды тазарту\" растау сұхбатын жасыру"
+msgstr "«Журналды тазарту» растау сұхбат терезесін жасыру"
 
 #: panel-plugin/notification-plugin-settings.glade:202
 msgid "Hide panel button when no unread notifications"
-msgstr "Оқылмаған хабарламалар жоқ болса, панель батырмасын жасыру"
+msgstr "Оқылмаған хабарландырулар жоқ болса, панель батырмасын жасыру"
 
 #: panel-plugin/notification-plugin-settings.glade:225
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:891
 msgid "Appearance"
-msgstr "Сыртқы түрі"
+msgstr "Сыртқы көрініс"
 
 #: panel-plugin/notification-plugin-settings.glade:242
 msgid "Show in menu"
@@ -141,15 +141,15 @@ msgstr "Мәзірде көрсету"
 
 #: panel-plugin/notification-plugin-settings.glade:256
 msgid "All notifications"
-msgstr "Барлық хабарламалар"
+msgstr "Барлық хабарландырулар"
 
 #: panel-plugin/notification-plugin-settings.glade:257
 msgid "Unread notifications"
-msgstr "Оқылмаған хабарламалар"
+msgstr "Оқылмаған хабарландырулар"
 
 #: panel-plugin/notification-plugin-settings.glade:269
 msgid "Behavior"
-msgstr "Мінез-құлығы"
+msgstr "Жұмыс тәртібі"
 
 #: panel-plugin/notification-plugin-settings.glade:286
 msgid "After showing the menu"
@@ -165,42 +165,42 @@ msgstr "Көрсетілген журнал жазбаларын оқылған 
 
 #: panel-plugin/notification-plugin-settings.glade:302
 msgid "Do nothing"
-msgstr "Ешнәрсе жасамау"
+msgstr "Ештеңе істемеу"
 
 #: panel-plugin/notification-plugin.desktop.in:5
 msgid "Notification Plugin"
-msgstr "Хабарламалар плагині"
+msgstr "Хабарландырулар плагині"
 
 #: panel-plugin/notification-plugin.desktop.in:6
 msgid "Notification plugin for the Xfce panel"
-msgstr "Xfce панелі үшін хабарламалар плагині"
+msgstr "Xfce панеліне арналған хабарландырулар плагині"
 
 #: xfce4-notifyd/main.c:62
 msgid ""
 "Your Wayland compositor does not support required protocol wlr-layer-shell."
-msgstr "Сіздің Wayland композиторыңыз қажетті wlr-layer-shell протоколына қолдау көрсетпейді."
+msgstr "Wayland композиторы қажетті wlr-layer-shell хаттамасын қолдамайды."
 
 #: xfce4-notifyd/main.c:69
 msgid "xfce4-notifyd was built without support for your windowing system."
-msgstr "xfce4-notifyd сіздің терезелер жүйесіне қолдаусыз құрастырылған."
+msgstr "xfce4-notifyd қолданыстағы терезелер жүйесін қолдамайтын етіп құрастырылған."
 
 #: xfce4-notifyd/main.c:88 xfce4-notifyd/main.c:99 xfce4-notifyd/main.c:111
 #: xfce4-notifyd-config/main.c:1272
 msgid "Xfce Notify Daemon"
-msgstr "Xfce хабарламалар қызметі"
+msgstr "Xfce хабарландырулар қызметі"
 
 #: xfce4-notifyd/main.c:91
 #, c-format
 msgid "Unknown option \"%s\"\n"
-msgstr "Белгісіз опция \"%s\"\n"
+msgstr "Белгісіз опция «%s»\n"
 
 #: xfce4-notifyd/main.c:101 xfce4-notifyd/main.c:113
 msgid "Unable to start notification daemon"
-msgstr "Хабарламалар қызметін жөнелту мүмкін емес"
+msgstr "Хабарландырулар қызметін іске қосу мүмкін емес"
 
 #: xfce4-notifyd/xfce-notify-daemon.c:590
 msgid "Another notification daemon is running, exiting\n"
-msgstr "Басқа хабарламалар қызметі іске қосулы тұр, жұмысты аяқтау\n"
+msgstr "Басқа хабарландырулар қызметі іске қосулы. Жұмыс аяқталуда\n"
 
 #: xfce4-notifyd/xfce-notify-daemon-log.c:175
 #: xfce4-notifyd/xfce-notify-daemon-log.c:206
@@ -212,7 +212,7 @@ msgstr "Басқа хабарламалар қызметі іске қосулы
 #: xfce4-notifyd/xfce-notify-daemon-log.c:327
 #: xfce4-notifyd/xfce-notify-daemon-log.c:339
 msgid "Log is unavailable"
-msgstr "Журнал қолжетімді емес"
+msgstr "Журнал қолжетімсіз"
 
 #: xfce4-notifyd/xfce-notify-daemon-log.c:180
 msgid "Log entry not found"
@@ -221,12 +221,12 @@ msgstr "Журнал жазбасы табылмады"
 #: xfce4-notifyd/xfce-notify-log.c:235
 #, c-format
 msgid "The notification log directory (%s) is not a directory"
-msgstr "Хабарламалар журналының бумасы (%s) бума емес"
+msgstr "Хабарландырулар журналы үшін көрсетілген жол (%s) бумаға сілтемейді"
 
 #: xfce4-notifyd/xfce-notify-log.c:247
 #, c-format
 msgid "Failed to open notification log: %s"
-msgstr "Хабарламалар журналын ашу сәтсіз аяқталды: %s"
+msgstr "Хабарландырулар журналын ашу сәтсіз аяқталды: %s"
 
 #: xfce4-notifyd/xfce-notify-log.c:331
 #, c-format
@@ -240,33 +240,33 @@ msgstr "сұраным соңындағы артық таңбалар"
 #: xfce4-notifyd/xfce-notify-log.c:458
 #, c-format
 msgid "Failed to create 'notifications' table: %s"
-msgstr "'notifications' кестесін жасау сәтсіз аяқталды: %s"
+msgstr "«notifications» кестесін жасау сәтсіз аяқталды: %s"
 
 #: xfce4-notifyd/xfce-notify-log.c:459
 #, c-format
 msgid "Failed to create DB timestamp index: %s"
-msgstr "Деректер базасының уақыт белгісі нұсқағышын жасау сәтсіз аяқталды: %s"
+msgstr "Дерекқорда уақыт белгісінің индексін жасау сәтсіз аяқталды: %s"
 
 #: xfce4-notifyd/xfce-notify-log.c:460
 #, c-format
 msgid "Failed to create DB is_read index: %s"
-msgstr "Деректер базасының is_read нұсқағышын жасау сәтсіз аяқталды: %s"
+msgstr "Дерекқорда is_read индексін жасау сәтсіз аяқталды: %s"
 
 #: xfce4-notifyd/xfce-notify-window.c:1453
 msgid "Default Action"
-msgstr "Үнсіз келісім бойынша әрекет"
+msgstr "Бастапқы әрекет"
 
 #: xfce4-notifyd/xfce4-notifyd.desktop.in:4
 msgid "Xfce Notification Daemon"
-msgstr "Xfce хабарламалар қызметі"
+msgstr "Xfce хабарландырулар қызметі"
 
 #: xfce4-notifyd-config/main.c:115
 msgid "Notification Preview"
-msgstr "Хабарламаны алдын-ала қарау"
+msgstr "Хабарландыруды алдын ала қарау"
 
 #: xfce4-notifyd-config/main.c:116
 msgid "This is what notifications will look like"
-msgstr "Хабарламалар осындай болады"
+msgstr "Хабарландырулар осындай болады"
 
 #: xfce4-notifyd-config/main.c:121
 msgid "Button"
@@ -274,14 +274,14 @@ msgstr "Батырма"
 
 #: xfce4-notifyd-config/main.c:128
 msgid "Notification preview failed"
-msgstr "Сынау хабарламасын көрсету сәтсіз"
+msgstr "Сынақ хабарландыруын көрсету сәтсіз аяқталды"
 
 #: xfce4-notifyd-config/main.c:591
 #, c-format
 msgid ""
 "Are you sure you want to delete notification settings for application "
 "\"%s\"?"
-msgstr "\"%s\" қолданбасы үшін хабарламалар  баптауларын өшіру керек пе?"
+msgstr "«%s» қолданбасының хабарландыру баптауларын өшіру керек пе?"
 
 #: xfce4-notifyd-config/main.c:595
 #: xfce4-notifyd-config/xfce-notify-log-viewer.c:930
@@ -291,7 +291,7 @@ msgstr "Өшіру"
 #: xfce4-notifyd-config/main.c:597
 #: xfce4-notifyd-config/xfce4-notifyd-config-known-app.glade:133
 msgid "Forget Application"
-msgstr "Қолданба тұралы ұмыту"
+msgstr "Қолданба туралы ұмыту"
 
 #: xfce4-notifyd-config/main.c:697
 msgid "Unspecified applications"
@@ -302,7 +302,7 @@ msgstr "Анықталмаған қолданбалар"
 msgid ""
 "<b>Currently only urgent notifications are shown.</b>\n"
 "Notification logging is %s."
-msgstr "<b>Ағымдағы уақытта тек маңызды хабарламалар көрсетіледі.</b>\nХабарламалар журналы %s."
+msgstr "<b>Қазір тек шұғыл хабарландырулар көрсетіледі.</b>\nХабарландыруларды журналға жазу %s."
 
 #: xfce4-notifyd-config/main.c:937
 msgid "enabled"
@@ -317,20 +317,20 @@ msgid ""
 "<big><b>Currently there are no known applications.</b></big>\n"
 "As soon as an application sends a notification\n"
 "it will appear in this list."
-msgstr "<big><b>Ағымдағы уақытта белгілі қолданбалар жоқ.</b></big>\nҚолданба хабарламаны жіберген соң, ол\nосы тізімде көрсетіледі."
+msgstr "<big><b>Әзірге белгілі қолданбалар жоқ.</b></big>\nҚолданба хабарландыру жібергенде,\nол осы тізімде пайда болады."
 
 #: xfce4-notifyd-config/main.c:1242
 msgid "Released under the terms of the GNU General Public License, version 2\n"
-msgstr "GNU General Public License, 2-ші нұсқасы аясында жарияланған\n"
+msgstr "GNU General Public License, 2-нұсқасы аясында жарияланған\n"
 
 #: xfce4-notifyd-config/main.c:1243
 #, c-format
 msgid "Please report bugs to %s.\n"
-msgstr "Ақаулықтар жөнінде хабарласыңыз: <%s>.\n"
+msgstr "Ақаулар туралы <%s> адресіне хабарлаңыз.\n"
 
 #: xfce4-notifyd-config/main.c:1274
 msgid "Settings daemon is unavailable"
-msgstr "Баптаулар қызметі қолжетерсіз"
+msgstr "Баптаулар қызметі қолжетімсіз"
 
 #: xfce4-notifyd-config/main.c:1376
 msgid "Display version information"
@@ -348,7 +348,7 @@ msgstr "SOCKET_ID"
 msgid ""
 "<big><b>Empty log</b></big>\n"
 "No notifications have been logged yet."
-msgstr "<big><b>Журнал бос</b></big>\nХабарламалар әлі жазылмаған."
+msgstr "<big><b>Журнал бос</b></big>\nЖурналға әлі хабарландыру жазылмаған."
 
 #: xfce4-notifyd-config/xfce-notify-log-viewer.c:195
 msgid "Refresh"
@@ -356,19 +356,19 @@ msgstr "Жаңарту"
 
 #: xfce4-notifyd-config/xfce-notify-log-viewer.c:196
 msgid "Refresh the notification log"
-msgstr "Хабарламалар журналын жаңарту"
+msgstr "Хабарландырулар журналын жаңарту"
 
 #: xfce4-notifyd-config/xfce-notify-log-viewer.c:205
 msgid "Clear the notification log"
-msgstr "Хабарламалар журналын тазарту"
+msgstr "Хабарландырулар журналын тазарту"
 
 #: xfce4-notifyd-config/xfce-notify-log-viewer.c:213
 msgid "Mark All Read"
-msgstr "Барлығын оқылған етіп белгілеу"
+msgstr "Барлығын оқылған деп белгілеу"
 
 #: xfce4-notifyd-config/xfce-notify-log-viewer.c:214
 msgid "Mark all unread notifications as read"
-msgstr "Барлық оқылмаған хабарламаларды оқылған деп белгілеу"
+msgstr "Барлық оқылмаған хабарландыруларды оқылған деп белгілеу"
 
 #: xfce4-notifyd-config/xfce-notify-log-viewer.c:222
 msgid "Copy To Clipboard"
@@ -392,7 +392,7 @@ msgstr "Журналдың орналасқан жерін көрсету"
 
 #: xfce4-notifyd-config/xfce-notify-log-viewer.c:241
 msgid "Shows the location of the log file in the file manager"
-msgstr "Файлдық менеджерде журнал файлының орналасқан жерін көрсетеді"
+msgstr "Журнал файлының орнын файл басқарушысында көрсету"
 
 #: xfce4-notifyd-config/xfce-notify-log-viewer.c:564
 msgid "Mark log entry _read"
@@ -413,27 +413,27 @@ msgstr "Көбірек журнал жазбаларын жүктеу..."
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:144
 msgid ""
 "The notification service is not running. No notifications will be shown."
-msgstr "Хабарламалар қызметі орындалып тұрған жоқ. Хабарламалар көрсетілмейді."
+msgstr "Хабарландырулар қызметі іске қосылмаған. Хабарландырулар көрсетілмейді."
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:223
 msgid "<b>Currently only urgent notifications are shown.</b>"
-msgstr "<b>Ағымдағы уақытта тек жедел хабарламалар көрсетіледі.</b>"
+msgstr "<b>Қазір тек шұғыл хабарландырулар көрсетіледі.</b>"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:309
 msgid "Fade out"
-msgstr "Жоғалу"
+msgstr "Біртіндеп жоғалу"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:322
 msgid "_Slide out"
-msgstr "_Жылжу"
+msgstr "Сы_рғып шығу"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:348
 msgid "Do not disturb"
-msgstr "Мазамды алмау"
+msgstr "Мазаламаңыз"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:372
 msgid "<b>Behavior</b>"
-msgstr "<b>Мінез-құлығы</b>"
+msgstr "<b>Жұмыс тәртібі</b>"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:386
 msgid "<b>Animations</b>"
@@ -443,37 +443,37 @@ msgstr "<b>Анимациялар</b>"
 msgid ""
 "By default the notification bubbles will be shown on the display on which "
 "the mouse pointer is located."
-msgstr "Үнсіз келісім бойынша, хабарламалық баннерлер тышқан курсоры орналасқан экранда көрсетіледі."
+msgstr "Бастапқыда хабарландыру баннерлері тышқан курсоры тұрған экранда көрсетіледі."
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:401
 msgid "Show notifications on"
-msgstr "Хабарламаларды көрсету"
+msgstr "Хабарландыруларды көрсету"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:414
 msgid ""
 "The \"Enable event sounds\" setting in the Appearance Settings dialog must "
 "be checked to hear notification sounds"
-msgstr "Хабарламалар дыбыстарын есту үшін, \"Сыртқы түрі\" баптаулар сұхбат терезесінде \"Оқиғалар дыбыстарын іске қосу\" белгіленген болуы тиіс"
+msgstr "Хабарландыру дыбыстарын есту үшін «Сыртқы көрініс» сұхбат терезесінде «Оқиға дыбыстарын іске қосу» құсбелгісін орнатыңыз"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:416
 msgid "_Mute sounds"
-msgstr "Дыбыстарды _басу"
+msgstr "Дыбыстарды сө_ндіру"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:443
 msgid "Always show percent-value notifications"
-msgstr "Әрқашан пайыздық мәні бар хабарламаларды көрсету"
+msgstr "Әрқашан пайыздық мәні бар хабарландыруларды көрсету"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:468
 msgid "When displaying notifications, show"
-msgstr "Хабарландыруларды көрсету кезінде, көрсету"
+msgstr "Хабарландыруда көрсетілетін ақпарат"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:482
 msgid "icon, summary, and body"
-msgstr "таңбаша, қорытынды және негізгі мәтін"
+msgstr "таңбаша, қысқаша мазмұн және негізгі мәтін"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:483
 msgid "icon and summary"
-msgstr "таңбаша және жиынтық"
+msgstr "таңбаша және қысқаша мазмұн"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:484
 msgid "icon and application name"
@@ -481,7 +481,7 @@ msgstr "таңбаша және қолданба аты"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:498
 msgid "monitor with mouse pointer"
-msgstr "тышқан нұсқағышы бар монитор"
+msgstr "тышқан курсоры тұрған монитор"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:499
 msgid "primary monitor"
@@ -496,7 +496,7 @@ msgid ""
 "Prevent redundant notifications. If a message with the same summary and body"
 " is already visible on screen, new identical alerts will be suppressed. "
 "Useful for multi-instance applications like chat clients."
-msgstr "Артық хабарландыруларды болдырмау. Егер экранда жиынтығы мен мәтіні бірдей хабарлама көрініп тұрса, жаңа бірдей ескертулер көрсетілмейді. Бұл чат клиенттері сияқты бірнеше данасы бар қолданбалар үшін пайдалы."
+msgstr "Қайталанатын хабарландыруларды көрсетпеу. Экранда қысқаша мазмұны мен мәтіні бірдей хабарландыру тұрса, жаңасы көрсетілмейді. Бұл чат клиенттері сияқты бірнеше данасы қатар жұмыс істейтін қолданбалар үшін пайдалы."
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:514
 msgid "_Suppress duplicate notifications"
@@ -517,11 +517,11 @@ msgstr "10"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:623
 msgid "_Opacity"
-msgstr "_Мөлдірсіздігі"
+msgstr "_Мөлдір еместік"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:637
 msgid "Default _position"
-msgstr "Не_гізгі орналасуы"
+msgstr "Бастапқы о_рны"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:652
 msgid "Top left"
@@ -549,17 +549,17 @@ msgstr "Төменгі ортада"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:687
 msgid "_Theme"
-msgstr "_Темасы"
+msgstr "_Тема"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:700
 msgid ""
 "Show the notification summary and body when the notification is a percent "
 "value, such as audio volume or screen brightness"
-msgstr "Хабарлама аудио дыбысы немесе экран жарықтылығы сияқты пайызбен берілсе, хабарлама қорытындысын мен денесін көрсету"
+msgstr "Дыбыс деңгейі немесе экран жарықтығы сияқты пайыздық мәндер үшін хабарландырудың қысқаша мазмұны мен негізгі мәтінін көрсету"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:702
 msgid "Show text with percent _values"
-msgstr "Пайыз мә_ндерімен мәтінді көрсету"
+msgstr "Пайыздық мә_ндермен бірге мәтінді көрсету"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:716
 msgid "Date/time _format"
@@ -567,7 +567,7 @@ msgstr "Күн/уақыт _пішімі"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:737
 msgid "Locale default"
-msgstr "Локальдің әдепкі мәні"
+msgstr "Локальдің бастапқы мәні"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:738
 msgid "Relative times"
@@ -579,15 +579,15 @@ msgstr "ISO8601"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:740
 msgid "Custom"
-msgstr "Таңдауыңызша"
+msgstr "Пайдаланушылық"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:768
 msgid "Show _Preview"
-msgstr "А_лдын-ала қарау"
+msgstr "А_лдын ала қарау"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:794
 msgid "_Disappear after"
-msgstr "_Кейін жасыру"
+msgstr "Жасыруға де_йінгі уақыт"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:812
 msgid ""
@@ -598,7 +598,7 @@ msgstr "Хабарландыруды жасаған кезде, қолданба
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:814
 msgid "Honor app-requested \"Disappear after\" time"
-msgstr "Қолданба сұраған \"Кейін жоғалу\" уақытын ескеру"
+msgstr "Қолданба сұраған көрсету ұзақтығын ескеру"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:837
 msgid "_Minimum notification width"
@@ -614,11 +614,11 @@ msgstr "Қолданбалар"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:955
 msgid "Log notifications"
-msgstr "Хабарламаларды журналдау"
+msgstr "Хабарландыруларды журналға жазу"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:981
 msgid "only during \"Do not disturb\", or when notification bodies are not shown"
-msgstr "тек \"Мазаламаңыз\" кезінде немесе хабарландыру мәтіндері көрсетілмегенде"
+msgstr "тек «Мазаламаңыз» кезінде немесе хабарландыру мәтіндері көрсетілмегенде"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:982
 msgid "always"
@@ -626,7 +626,7 @@ msgstr "әрқашан"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:994
 msgid "Log applications"
-msgstr "Қолданбаларды журналдау"
+msgstr "Журналға жазылатын қолданбалар"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:1025
 msgid "all"
@@ -634,11 +634,11 @@ msgstr "барлығы"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:1026
 msgid "all except blocked"
-msgstr "барлығы, тек блокталғаннан басқасы"
+msgstr "бұғатталғандардан басқасының бәрі"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:1027
 msgid "only blocked"
-msgstr "тек блокталған"
+msgstr "тек бұғатталғандар"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:1039
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:1055
@@ -655,7 +655,7 @@ msgstr "Журнал"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config-known-app.glade:27
 msgid "Mute application"
-msgstr "Қолданба дыбысын басу"
+msgstr "Қолданбаның хабарландыруларын сөндіру"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config-known-app.glade:62
 msgid "Allow urgent notifications"
@@ -667,4 +667,4 @@ msgstr "Журналға қосу"
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.desktop.in:5
 msgid "Customize how notifications appear on your screen"
-msgstr "Хабарламалар көрсетілуін таңдаңыз"
+msgstr "Хабарландырулардың экранда көрсетілуін баптау"
