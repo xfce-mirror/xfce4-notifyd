@@ -6,7 +6,7 @@
 # Dejweed, 2025-2026
 # 8b03701f910565d01acaec9ce3f558ab_e9f0fee <b5b06e8f85fb8288fe43ad0bc2422d94_32848>, 2013
 # Arnold Marko <arnold.marko@gmail.com>, 2020,2023
-# Kernc, 2015
+# K, 2015
 msgid ""
 msgstr ""
 "Project-Id-Version: Xfce Apps\n"
@@ -416,7 +416,7 @@ msgstr "Nalagam več dnevniških vnosov ..."
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:144
 msgid ""
 "The notification service is not running. No notifications will be shown."
-msgstr "Storitev obveščanja in zagnana. Obvestila ne bodo prikazana."
+msgstr "Storitev obveščanja ni zagnana. Obvestila ne bodo prikazana."
 
 #: xfce4-notifyd-config/xfce4-notifyd-config.glade:223
 msgid "<b>Currently only urgent notifications are shown.</b>"
